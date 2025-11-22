@@ -1,0 +1,118 @@
+/* Weather forecast styles */
+.weather-response {
+    width: 100%;
+}
+
+.current-weather {
+    margin-bottom: 32px;
+    padding: 24px;
+    background: rgba(102, 126, 234, 0.1);
+    border-left: 4px solid #667eea;
+    border-radius: 12px;
+}
+
+.current-weather h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.forecast-section {
+    margin-top: 24px;
+}
+
+.forecast-section h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    background: var(--secondary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 16px;
+}
+
+.forecast-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.forecast-card:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(102, 126, 234, 0.3);
+}
+
+.forecast-card.today {
+    background: rgba(102, 126, 234, 0.15);
+    border-color: #667eea;
+}
+
+.forecast-date {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.forecast-card.today .forecast-date {
+    color: #667eea;
+    font-weight: 600;
+}
+
+.forecast-icon {
+    font-size: 2.5rem;
+    margin: 12px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+.forecast-temps {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 12px 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.temp-high {
+    color: #fca5a5;
+}
+
+.temp-low {
+    color: #93c5fd;
+}
+
+.forecast-precip {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .forecast-grid {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 12px;
+    }
+
+    .forecast-card {
+        padding: 12px;
+    }
+
+    .forecast-icon {
+        font-size: 2rem;
+    }
+}
